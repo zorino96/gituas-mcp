@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gituas/gituas",
+  "title": "Gituas",
+  "description": "Post, answer comments and messages on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram.",
+  "version": "1.0.6",
+  "websiteUrl": "https://gituas.com/en/mcp",
+  "repository": {
+    "url": "https://github.com/zorino96/gituas-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gituas.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gituas.com/mcp"
+    }
+  ]
+}
