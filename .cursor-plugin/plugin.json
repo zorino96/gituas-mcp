@@ -1,0 +1,11 @@
+{
+  "name": "gituas",
+  "displayName": "Gituas",
+  "version": "1.0.0",
+  "description": "Post, answer comments and messages on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram.",
+  "author": { "name": "Gituas" },
+  "homepage": "https://gituas.com/en/mcp",
+  "repository": "https://github.com/zorino96/gituas-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

@@ -33,6 +33,14 @@ You need a Gituas account with at least one connected social account. Start free
 }
 ```
 
+**Gemini CLI**:
+
+```
+gemini extensions install https://github.com/zorino96/gituas-mcp
+```
+
+Then type `/mcp auth gituas` to sign in.
+
 **Claude Code**:
 
 ```

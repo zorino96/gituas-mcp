@@ -1,0 +1,10 @@
+{
+  "name": "gituas",
+  "version": "1.0.0",
+  "description": "Post, answer comments and messages on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram.",
+  "mcpServers": {
+    "gituas": {
+      "httpUrl": "https://gituas.com/mcp"
+    }
+  }
+}
