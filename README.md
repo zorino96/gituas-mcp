@@ -1,5 +1,7 @@
 # Gituas MCP server
 
+[![Listed on Find MCP Data](https://findmcpdata.com/servers/gituas/badge.svg)](https://findmcpdata.com/servers/gituas)
+
 Run your social accounts from your AI app. Gituas connects Claude, ChatGPT, VS Code, Cursor and other MCP apps to the Facebook, Instagram, TikTok, YouTube and WhatsApp accounts, and the Telegram bot, that you connected to Gituas.
 
 - **Server address:** `https://gituas.com/mcp` (Streamable HTTP)
